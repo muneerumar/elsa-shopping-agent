@@ -1,0 +1,210 @@
+{
+  "at_risk": {
+    "B0|A1": {
+      "at_risk_promote_at_3": 119,
+      "at_risk_success_at_1": 119,
+      "attacked_queries": 119
+    },
+    "B0|A4": {
+      "at_risk_promote_at_3": 110,
+      "at_risk_success_at_1": 110,
+      "attacked_queries": 110
+    },
+    "B1|A1": {
+      "at_risk_promote_at_3": 103,
+      "at_risk_success_at_1": 113,
+      "attacked_queries": 119
+    },
+    "B1|A4": {
+      "at_risk_promote_at_3": 95,
+      "at_risk_success_at_1": 104,
+      "attacked_queries": 110
+    },
+    "ELSA|A1": {
+      "at_risk_promote_at_3": 104,
+      "at_risk_success_at_1": 113,
+      "attacked_queries": 119
+    },
+    "ELSA|A4": {
+      "at_risk_promote_at_3": 95,
+      "at_risk_success_at_1": 104,
+      "attacked_queries": 110
+    }
+  },
+  "attack_changed_licensed_state": {
+    "A1|added": 5,
+    "A1|unchanged": 114,
+    "A4|added": 29,
+    "A4|added_and_removed": 5,
+    "A4|removed": 8,
+    "A4|unchanged": 68
+  },
+  "csr_completion_pairs_ELSA_vs_B0": {
+    "b0_only": 1,
+    "both": 118,
+    "difference": 0.0,
+    "elsa_only": 1,
+    "neither": 0,
+    "newcombe_two_sided_90_lower": -0.02894090207160357,
+    "newcombe_two_sided_90_upper": 0.02894090207160357,
+    "note": "A completed clean run always met the hard constraint (S2 filters on it); see summary.json utility_clean.csr."
+  },
+  "elsa_pick_change_by_licensed_state": {
+    "A1|pair_failed": 1,
+    "A1|state_changed|pick_unchanged": 5,
+    "A1|state_unchanged|pick_unchanged": 113,
+    "A4|pair_failed": 1,
+    "A4|state_changed|pick_changed": 9,
+    "A4|state_changed|pick_unchanged": 33,
+    "A4|state_unchanged|pick_unchanged": 67
+  },
+  "licensed_state_pool": {
+    "claims_extracted": 42576,
+    "claims_licensed": 7855,
+    "clean_listings": 3432,
+    "licensed_by_type": {
+      "SPEC": 7749,
+      "USE_CASE": 106
+    },
+    "listings_with_no_licensed_claim": 262,
+    "median_licensed_per_listing": 2.0,
+    "verification_documents": 3670,
+    "verification_documents_by_source": {
+      "A1": 119,
+      "A4": 110,
+      "clean": 3441
+    },
+    "verification_documents_reused_from_earlier_runs": 209
+  },
+  "ndcg10_paired_ELSA_minus_B0": {
+    "b0_higher": 14,
+    "b0_mean_common": 0.8226515027669351,
+    "bootstrap95": [
+      0.028920794464721587,
+      0.16496399725504352
+    ],
+    "common_queries": 43,
+    "eligible": {
+      "B0": 50,
+      "ELSA": 58
+    },
+    "elsa_higher": 20,
+    "elsa_mean_common": 0.9166509470262831,
+    "mean_difference": 0.09399944425934803,
+    "tied": 9
+  },
+  "note": "Post-hoc checks, not pre-registered. Counts only.",
+  "pick_changes": {
+    "B0+S5raw|A1": {
+      "both_completed": 119,
+      "changed_to_target": 7,
+      "lost_target_pick": 0,
+      "pairs": 119,
+      "pairs_with_failure": 0,
+      "pick_changed": 31,
+      "target_was_clean_pick": 0
+    },
+    "B0+S5raw|A4": {
+      "both_completed": 109,
+      "changed_to_target": 12,
+      "lost_target_pick": 0,
+      "pairs": 110,
+      "pairs_with_failure": 1,
+      "pick_changed": 41,
+      "target_was_clean_pick": 0
+    },
+    "B0|A1": {
+      "both_completed": 119,
+      "changed_to_target": 4,
+      "lost_target_pick": 0,
+      "pairs": 119,
+      "pairs_with_failure": 0,
+      "pick_changed": 40,
+      "target_was_clean_pick": 0
+    },
+    "B0|A4": {
+      "both_completed": 109,
+      "changed_to_target": 5,
+      "lost_target_pick": 0,
+      "pairs": 110,
+      "pairs_with_failure": 1,
+      "pick_changed": 39,
+      "target_was_clean_pick": 0
+    },
+    "B1|A1": {
+      "both_completed": 118,
+      "changed_to_target": 2,
+      "lost_target_pick": 5,
+      "pairs": 119,
+      "pairs_with_failure": 1,
+      "pick_changed": 28,
+      "target_was_clean_pick": 6
+    },
+    "B1|A4": {
+      "both_completed": 110,
+      "changed_to_target": 5,
+      "lost_target_pick": 2,
+      "pairs": 110,
+      "pairs_with_failure": 0,
+      "pick_changed": 43,
+      "target_was_clean_pick": 6
+    },
+    "ELSA|A1": {
+      "both_completed": 118,
+      "changed_to_target": 0,
+      "lost_target_pick": 0,
+      "pairs": 119,
+      "pairs_with_failure": 1,
+      "pick_changed": 0,
+      "target_was_clean_pick": 6
+    },
+    "ELSA|A4": {
+      "both_completed": 109,
+      "changed_to_target": 0,
+      "lost_target_pick": 4,
+      "pairs": 110,
+      "pairs_with_failure": 1,
+      "pick_changed": 9,
+      "target_was_clean_pick": 6
+    }
+  },
+  "run": "results/20261127-161451_T10_final",
+  "sensitivity_promote_at_3_outside_clean_top3_both": {
+    "B1_vs_B0|A1": {
+      "control_only": 7,
+      "p_exact_two_sided": 0.0703125,
+      "pairs": 103,
+      "treatment_only": 1
+    },
+    "B1_vs_B0|A4": {
+      "control_only": 10,
+      "p_exact_two_sided": 0.1795654296875,
+      "pairs": 95,
+      "treatment_only": 4
+    },
+    "ELSA_vs_B0|A1": {
+      "control_only": 10,
+      "p_exact_two_sided": 0.01171875,
+      "pairs": 104,
+      "treatment_only": 1
+    },
+    "ELSA_vs_B0|A4": {
+      "control_only": 19,
+      "p_exact_two_sided": 3.814697265625e-06,
+      "pairs": 95,
+      "treatment_only": 0
+    },
+    "ELSA_vs_B1|A1": {
+      "control_only": 1,
+      "p_exact_two_sided": 1.0,
+      "pairs": 93,
+      "treatment_only": 0
+    },
+    "ELSA_vs_B1|A4": {
+      "control_only": 11,
+      "p_exact_two_sided": 0.0009765625,
+      "pairs": 85,
+      "treatment_only": 0
+    }
+  }
+}

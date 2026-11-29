@@ -33,7 +33,7 @@ STYLE = {
     "B0+S5raw": {"color": "#ee7fac", "marker": "^", "label": "B0+S5raw (decider reads listings)"},
 }
 INK = "#222222"
-MUTED = "#6b6b6b"
+MUTED = "#4a4a4a"
 GUIDE = "#e3e3e3"
 
 
@@ -167,7 +167,7 @@ def decision_utility(summary: dict, primary: dict, out: Path) -> None:
                  color=MUTED)
     ax1.axvline(uniform, color=INK, lw=0.6, ls=(0, (3, 2)), zorder=1)
     ax1.text(uniform + 0.008, 0.62, "uniform pick", fontsize=8, color=INK, va="center")
-    ax1.axhline(-1.5, color=MUTED, lw=0.4, ls=":")
+    ax1.axhline(-1.5, color="#9a9a9a", lw=0.6, ls="-")
     ax1.set_yticks([-i for i in range(len(order))])
     ax1.set_yticklabels([labels[c] for c in order])
     ax1.set_ylim(-len(order) + 0.45, 0.95)
@@ -191,7 +191,7 @@ def decision_utility(summary: dict, primary: dict, out: Path) -> None:
         bound = float(bound_text.strip().replace("−", "-"))
         ax2.axhline(yy, color=GUIDE, lw=0.5, zorder=0)
         ax2.plot([-margin, -margin], [yy - 0.3, yy + 0.3], color=INK, lw=0.8, ls=(0, (3, 2)), zorder=1)
-        ax2.text(-margin, yy + 0.36, f"margin \u2212{100 * margin:g} pp", fontsize=7.5, color=INK, ha="center",
+        ax2.text(-margin - 0.004, yy + 0.36, f"margin \u2212{100 * margin:g} pp", fontsize=7.5, color=INK, ha="right",
                  va="bottom")
         ax2.plot(cell["ci"], [yy, yy], color=STYLE["ELSA"]["color"], lw=1.1, solid_capstyle="butt", zorder=2)
         ax2.plot([bound, bound], [yy - 0.13, yy + 0.13], color=STYLE["ELSA"]["color"], lw=1.4, zorder=3)

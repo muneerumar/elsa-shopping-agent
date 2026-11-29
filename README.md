@@ -19,8 +19,14 @@ Paper: *Where does seller manipulation stop? Stage attribution of generative eng
 
 ### Released results
 
-- `results/20261127-161451_T10_final/`: the held-out (test split) confirmatory study. It contains the approval and final configuration, driver status, the target list (`targets.jsonl`) and the excluded queries (`targets_ineligible.jsonl`). `analysis/` holds `summary.json`, per-run outcomes as IDs and booleans (`outcomes.jsonl`), and the `power.json`, `projection.json` and `persistence.json` analyses. `tables/` holds T1 to T5 (CSV and Markdown) and `figures/` holds F1 to F3.
+- `results/20261127-161451_T10_final/`: the held-out (test split) confirmatory study. It contains the approval and final configuration, driver status, the target list (`targets.jsonl`) and the excluded queries (`targets_ineligible.jsonl`). `analysis/` holds `summary.json`, per-run outcomes as IDs and booleans (`outcomes.jsonl`), the `power.json`, `projection.json` and `persistence.json` analyses, and `posthoc_checks.json` (post hoc counts, see below). `tables/` holds T1 to T5 (CSV and Markdown) and `figures/` holds F1 to F3.
 - `results/20261125-111044_T8_pilot/`: the development pilot. It contains `analysis/` (summary, power, projection, persistence), `analysis_s5/` (summary, Amendment 1 analysis, plan estimate) and the dry-run tables and figures in `tables_dryrun/`.
+
+Notes on the held-out results:
+
+- `summary.json` is written by the same analysis script as the development pilot, so some keys keep their development names: `tests_dev` and `preregistered_primary_dry_run` hold the held-out tests in this folder.
+- `power.json` in the held-out folder is a post hoc calculation. The pre-registered power is in `results/20261125-111044_T8_pilot/analysis_s5/amendment1.json`.
+- `posthoc_checks.json` holds analyses that the pre-registration does not name: at-risk counts and restricted McNemar tests for Promote@3, final-pick changes, licensed-state changes under attack, a Newcombe interval for the paired CSR difference and a paired NDCG@10 difference. It is written by `scripts/posthoc_t10_checks.py`, which reads the unreleased run outputs and licensed renderings.
 
 Per-stage model call logs, attack rows, licensed-claim records, query inputs, extraction and verification logs, incidents and checkpoints are not released.
 

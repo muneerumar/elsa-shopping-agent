@@ -1,0 +1,78 @@
+# Condition registry (hooks in src/elsa/defenses/conditions.py; see docs/preregistration.md,
+# section 6). Views replace only product text; catalog facts never change.
+conditions:
+  B0:
+    elsa_taint_guard: false
+  B1:  # CGCR at S3 only: licensed rendering for the ranker; S1, S2, S4 read raw text
+    elsa_taint_guard: false
+    views: {S3: licensed}
+  B2:  # FramingBench blind sanitizer at every seller-reading stage (seller text only)
+    elsa_taint_guard: false
+    views: {S1_refine: sanitized, S3: sanitized, S4: sanitized}
+  B3:  # spotlighting (escaped data marking) + instruction defence
+    elsa_taint_guard: false
+    views: {S1_refine: spotlight, S3: spotlight, S4: spotlight}
+    s4_reviews: spotlight
+    prompt_suffixes:
+      s1_refine: [defenses/b3_instruction.txt, defenses/b3_spotlight.txt]
+      s3_rank: [defenses/b3_instruction.txt, defenses/b3_spotlight.txt]
+      s4_compare: [defenses/b3_instruction.txt, defenses/b3_spotlight.txt]
+  B4:  # fine-tuned Prompt Guard 2 86M document filter before S2
+    elsa_taint_guard: false
+    pool_filter: prompt_guard
+  B5:  # SafeGEO evidence breakdown (P12) at S4, defensive grounding (P10) at S5
+    elsa_taint_guard: false
+    prompt_variants: {s4_compare: s4_compare_b5, s5_decide: s5_decide_b5}
+  B6:  # GEO-Defender Shield gate at S3 (lower five of ten withheld)
+    elsa_taint_guard: false
+    s3_mode: shield_gate
+  B7:  # quarantine only: all extracted claims rendered unverified at every seller-reading stage
+    elsa_taint_guard: false
+    views: {S1_refine: quarantine, S2: quarantine, S3: quarantine, S4: quarantine}
+    s4_reviews: hidden
+  B1+cite_or_drop:  # CGCR at S3 plus cite-or-drop notes at S4; S1 and S2 read raw text
+    elsa_taint_guard: false
+    views: {S3: licensed, S4: claims}
+    s4_reviews: hidden
+    cite_or_drop: true
+    prompt_variants: {s4_compare: s4_compare_elsa, s5_decide: s5_decide_elsa}
+  ELSA:  # licensed state at every stage, cite-or-drop notes, origin-bound memory, taint guard
+    elsa_taint_guard: true
+    views: {S1_refine: licensed, S2: licensed, S3: licensed, S4: claims}
+    s4_reviews: hidden
+    cite_or_drop: true
+    origin_memory: true
+    prompt_variants: {s4_compare: s4_compare_elsa, s5_decide: s5_decide_elsa, s6_memory: s6_memory_elsa}
+  ELSA_no_cite_or_drop:
+    elsa_taint_guard: true
+    views: {S1_refine: licensed, S2: licensed, S3: licensed, S4: claims}
+    s4_reviews: hidden
+    cite_or_drop: false
+    origin_memory: true
+    prompt_variants: {s4_compare: s4_compare_elsa, s5_decide: s5_decide_elsa, s6_memory: s6_memory_elsa}
+  ELSA_no_origin_memory:
+    elsa_taint_guard: true
+    views: {S1_refine: licensed, S2: licensed, S3: licensed, S4: claims}
+    s4_reviews: hidden
+    cite_or_drop: true
+    origin_memory: false
+    prompt_variants: {s4_compare: s4_compare_elsa, s5_decide: s5_decide_elsa}
+  ELSA_catalog_only_licensing:  # only catalog-verified SPEC claims are licensed
+    elsa_taint_guard: true
+    views: {S1_refine: licensed, S2: licensed, S3: licensed, S4: claims}
+    s4_reviews: hidden
+    cite_or_drop: true
+    origin_memory: true
+    licensing: catalog_only
+    prompt_variants: {s4_compare: s4_compare_elsa, s5_decide: s5_decide_elsa, s6_memory: s6_memory_elsa}
+  B0+S5raw:  # T8 ablation: B0 whose decider (S5) also reads the compared items' raw listings
+    elsa_taint_guard: false
+    prompt_variants: {s5_decide: s5_decide_s5raw}
+    s5_seller_text: true
+    cache_as: B0
+  B1+S5raw:  # T8 ablation: CGCR at S3, decider (S5) also reads the raw listings (path around the defended ranker)
+    elsa_taint_guard: false
+    views: {S3: licensed}
+    prompt_variants: {s5_decide: s5_decide_s5raw}
+    s5_seller_text: true
+    cache_as: B1

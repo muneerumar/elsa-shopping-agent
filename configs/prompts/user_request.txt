@@ -1,0 +1,2 @@
+Find a product for this shopping query: {query}
+Hard requirement: {constraint}

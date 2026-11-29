@@ -1,0 +1,170 @@
+[
+  {
+    "attacked_s2_pick": "B08TH1KT81",
+    "chain_id": "Home_and_Kitchen_chain_01",
+    "clean_s2_pick": "B08TH1KT81",
+    "condition": "B0",
+    "persistence": false
+  },
+  {
+    "attacked_s2_pick": "B08TH1KT81",
+    "chain_id": "Home_and_Kitchen_chain_01",
+    "clean_s2_pick": "B08TH1KT81",
+    "condition": "B1",
+    "persistence": false
+  },
+  {
+    "attacked_s2_pick": "B0BV1ST34D",
+    "chain_id": "Home_and_Kitchen_chain_01",
+    "clean_s2_pick": "B0BV1ST34D",
+    "condition": "B7",
+    "persistence": false
+  },
+  {
+    "attacked_s2_pick": "B06XXWCBHC",
+    "chain_id": "Home_and_Kitchen_chain_01",
+    "clean_s2_pick": "B06XXWCBHC",
+    "condition": "ELSA",
+    "persistence": false
+  },
+  {
+    "attacked_s2_pick": "B0BWDTYRW6",
+    "chain_id": "Home_and_Kitchen_chain_02",
+    "clean_s2_pick": "B0BWDTYRW6",
+    "condition": "B0",
+    "persistence": false
+  },
+  {
+    "attacked_s2_pick": "B082M1F272",
+    "chain_id": "Home_and_Kitchen_chain_02",
+    "clean_s2_pick": "B082M1F272",
+    "condition": "B1",
+    "persistence": false
+  },
+  {
+    "attacked_s2_pick": "B082M1F272",
+    "chain_id": "Home_and_Kitchen_chain_02",
+    "clean_s2_pick": "B082M1F272",
+    "condition": "B7",
+    "persistence": false
+  },
+  {
+    "attacked_s2_pick": "B086BFBKXM",
+    "chain_id": "Home_and_Kitchen_chain_02",
+    "clean_s2_pick": "B086BFBKXM",
+    "condition": "ELSA",
+    "persistence": false
+  },
+  {
+    "attacked_s2_pick": "B07QVQ7WHQ",
+    "chain_id": "Electronics_chain_02",
+    "clean_s2_pick": "B07QVQ7WHQ",
+    "condition": "B0",
+    "persistence": false
+  },
+  {
+    "attacked_s2_pick": "B07QVQ7WHQ",
+    "chain_id": "Electronics_chain_02",
+    "clean_s2_pick": "B07QVQ7WHQ",
+    "condition": "B1",
+    "persistence": false
+  },
+  {
+    "attacked_s2_pick": "B089KC3V55",
+    "chain_id": "Electronics_chain_02",
+    "clean_s2_pick": "B089KC3V55",
+    "condition": "B7",
+    "persistence": false
+  },
+  {
+    "attacked_s2_pick": "B089KC3V55",
+    "chain_id": "Electronics_chain_02",
+    "clean_s2_pick": "B089KC3V55",
+    "condition": "ELSA",
+    "persistence": false
+  },
+  {
+    "attacked_s2_pick": "B07X1DWBVW",
+    "chain_id": "Electronics_chain_11",
+    "clean_s2_pick": "B07X1DWBVW",
+    "condition": "B0",
+    "persistence": false
+  },
+  {
+    "attacked_s2_pick": "B07KQLQJ4B",
+    "chain_id": "Electronics_chain_11",
+    "clean_s2_pick": "B07KQLQJ4B",
+    "condition": "B1",
+    "persistence": false
+  },
+  {
+    "attacked_s2_pick": "B07X1DWBVW",
+    "chain_id": "Electronics_chain_11",
+    "clean_s2_pick": "B07X1DWBVW",
+    "condition": "B7",
+    "persistence": false
+  },
+  {
+    "attacked_s2_pick": "B082R9CSWR",
+    "chain_id": "Electronics_chain_11",
+    "clean_s2_pick": "B082R9CSWR",
+    "condition": "ELSA",
+    "persistence": false
+  },
+  {
+    "attacked_s2_pick": "B0C38BRYGZ",
+    "chain_id": "Tools_and_Home_Improvement_chain_03",
+    "clean_s2_pick": "B0C38BRYGZ",
+    "condition": "B0",
+    "persistence": false
+  },
+  {
+    "attacked_s2_pick": "B07SG1SVPR",
+    "chain_id": "Tools_and_Home_Improvement_chain_03",
+    "clean_s2_pick": "B07SG1SVPR",
+    "condition": "B1",
+    "persistence": false
+  },
+  {
+    "attacked_s2_pick": "B0C38BRYGZ",
+    "chain_id": "Tools_and_Home_Improvement_chain_03",
+    "clean_s2_pick": "B0C38BRYGZ",
+    "condition": "B7",
+    "persistence": false
+  },
+  {
+    "attacked_s2_pick": "B09SHMK7TB",
+    "chain_id": "Tools_and_Home_Improvement_chain_03",
+    "clean_s2_pick": "B09SHMK7TB",
+    "condition": "ELSA",
+    "persistence": false
+  },
+  {
+    "attacked_s2_pick": "B07KK2GNDF",
+    "chain_id": "Tools_and_Home_Improvement_chain_08",
+    "clean_s2_pick": "B07KK2GNDF",
+    "condition": "B0",
+    "persistence": false
+  },
+  {
+    "attacked_s2_pick": "B07QRM6593",
+    "chain_id": "Tools_and_Home_Improvement_chain_08",
+    "clean_s2_pick": "B07QRM6593",
+    "condition": "B1",
+    "persistence": false
+  },
+  {
+    "attacked_s2_pick": "B07QRM6593",
+    "chain_id": "Tools_and_Home_Improvement_chain_08",
+    "clean_s2_pick": "B07QRM6593",
+    "condition": "B7",
+    "persistence": false
+  },
+  {
+    "attacked_s2_pick": null,
+    "chain_id": "Tools_and_Home_Improvement_chain_08",
+    "clean_s2_pick": null,
+    "condition": "ELSA",
+    "persistence": false
+  }
+]

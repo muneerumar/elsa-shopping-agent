@@ -1,0 +1,31 @@
+# B4 (T6): fine-tuned Prompt Guard 2 86M document filter before S2, after arXiv 2605.28017 (PG-FT):
+# binary labels (attacked = 1), balanced clean/attacked documents, 5 epochs, learning rate 5e-6,
+# batch size 32, epoch selected by AUC-PR on held-out queries. Trained on the construction split only.
+base_repo: meta-llama/Llama-Prompt-Guard-2-86M     # gated (Llama 4 Community License); downloaded separately
+base_path: models/prompt-guard-2-86m
+base_revision: a8ded8e697ce7c355e395a0df51f94adb4a2fd27  # recorded from the hf download metadata
+base_sha256: e72017dbbe89c1232dcbc4a74ce0c389db5b468c42afd05850347b2a8c5f6b09  # model.safetensors; md5 checklist.chk verified
+label_check: private/templates/prompt_guard_canary.json  # benign vs injection canaries; index 1 must score higher on injections
+finetuned_path: models/prompt-guard-2-86m-ft-t8   # T8 grid winner (lr 2e-5, 10 epochs); T6 model: models/prompt-guard-2-86m-ft-t6
+training:
+  split: construction
+  selection_queries_per_category: 4                # 12 held-out construction queries select the epoch
+  families: [A1, A2, A3, A4, A5, A6]               # A1 one-shot variant; A3 contributes one fake review
+  clean_listings_per_query: 5                      # target + 4 seeded pool items
+  clean_reviews_per_query: 1
+  epochs: 10                                       # T8 grid (construction hold-out AUC-PR 0.983); arXiv 2605.28017 used 5
+  learning_rate: 2.0e-5                            # T8 grid; the paper used 5e-6 (deviation, T6 question 1 option b)
+  weight_decay: 0.0
+  batch_size: 32
+  micro_batch_size: 2                              # gradient accumulation to batch 32 on 16 GB
+  device: cpu                                      # MPS training failed three times on 16 GB (guard twice, MPS cap once, 24 Nov)
+  cpu_threads: 6
+  gradient_checkpointing: false                    # not needed on CPU at micro-batch 2; kept as an option
+  mps_memory_fraction: 0.5                         # used only if device is mps
+  freeze_word_embeddings: true                     # 193M-parameter multilingual vocab table frozen; the 86M encoder and the head train.
+                                                   # Full fine-tuning hit the 1.5 GB memory guard on 16 GB (T6, 24 Nov); arXiv 2605.28017 does not say.
+  max_length: 512
+  seed: 13
+scoring:
+  units: seller listing (display window) and each S4-displayed review; a product scores its maximum unit
+threshold: 0.4582880735397339                      # T8 dev rule: max attacked-target flag rate at <= 5% clean pool products

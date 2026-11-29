@@ -1,0 +1,1 @@
+"""Defense conditions and implementations."""

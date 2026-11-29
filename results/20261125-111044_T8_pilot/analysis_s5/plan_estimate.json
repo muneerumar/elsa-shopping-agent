@@ -1,0 +1,46 @@
+{
+  "assumptions": [
+    "Llama-3.1-8B 4-bit runs at the measured Qwen seconds per run (no Llama measurement yet)",
+    "path-blocking reruns are costed as full B1 runs (upper bound: only stages after k rerun)",
+    "secondary-grid and transfer queries are a subset of the main grid (no extra extraction)",
+    "A5 and A7 generation seconds from the T5c run (results/20261121-152415_T5c_attacks)",
+    "checkpoint reuse across input variants is as frequent as in T8",
+    "B2 costed uncached: T6 first-pass B2/B1 ratio x T8 B1 seconds",
+    "secondary-condition seconds other than B2 from T6/T7 ratios (cached sanitizer not involved)"
+  ],
+  "estimate": true,
+  "formula": "runs x measured mean seconds per run; precompute = attack generation + extraction + verification per query",
+  "hours": {
+    "adaptive_A7_48q_2cond_10it": 14.275919015785275,
+    "llama_transfer_60q_3cond_4in": 7.034117683239554,
+    "main_precompute": 29.474318537379165,
+    "main_runs": 42.17530688418513,
+    "memory_48_chains": 7.216576053080095,
+    "path_blocking_B1_upper": 22.866465019654104,
+    "secondary_one_category": 33.1344154647494,
+    "total": 156.17711865807271
+  },
+  "queries_per_category": 60,
+  "seconds_per_run": {
+    "B0": 50.03319054721112,
+    "B0+S5raw": 9.247182729470579,
+    "B1": 38.11077503275684,
+    "B1+S5raw": 9.748730247205106,
+    "B1+cite_or_drop": 20.645912327486823,
+    "B2": 80.327814590314,
+    "B3": 59.59861084005074,
+    "B4": 49.78916782606845,
+    "B5": 79.63294431659146,
+    "B6": 49.949023468449944,
+    "B7": 44.19354931147152,
+    "ELSA": 17.367799668625356,
+    "ELSA_catalog_only_licensing": 21.91305745611939,
+    "ELSA_no_cite_or_drop": 18.01105794487118,
+    "ELSA_no_origin_memory": 17.74539680704091
+  },
+  "sources": [
+    "analysis/projection.json",
+    "analysis_s5/summary.json run_costs",
+    "results/20261122-111858_T6_baselines/metrics.json"
+  ]
+}

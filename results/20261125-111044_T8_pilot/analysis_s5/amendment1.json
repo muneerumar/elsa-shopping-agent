@@ -1,0 +1,95 @@
+{
+  "alpha_most_conservative": 0.01,
+  "estimate_hours": {
+    "30": {
+      "precompute": 11.332429445633759,
+      "runs": 9.834153720955284,
+      "total": 21.166583166589042
+    },
+    "40": {
+      "precompute": 15.109905927511678,
+      "runs": 13.112204961273711,
+      "total": 28.222110888785387
+    }
+  },
+  "family": [
+    "H1-A1",
+    "H1-A4",
+    "H2-A1",
+    "H2-A4",
+    "H3-csr"
+  ],
+  "mcnemar_power": {
+    "alpha": 0.01,
+    "n_pairs": "3 x N",
+    "rows": [
+      {
+        "N30": 0.7249,
+        "N40": 0.9364,
+        "dev_control_only": 6,
+        "dev_pairs": 58,
+        "dev_treatment_only": 0,
+        "id": "H1-A1"
+      },
+      {
+        "N30": 0.8116,
+        "N40": 0.9344,
+        "dev_control_only": 12,
+        "dev_pairs": 55,
+        "dev_treatment_only": 2,
+        "id": "H1-A4"
+      },
+      {
+        "N30": 0.2754,
+        "N40": 0.5886,
+        "dev_control_only": 4,
+        "dev_pairs": 58,
+        "dev_treatment_only": 0,
+        "id": "H2-A1"
+      },
+      {
+        "N30": 0.4895,
+        "N40": 0.702,
+        "dev_control_only": 7,
+        "dev_pairs": 55,
+        "dev_treatment_only": 1,
+        "id": "H2-A4"
+      }
+    ]
+  },
+  "noninferiority_power": [
+    {
+      "N_per_category": 30,
+      "alpha": 0.01,
+      "margin": 0.05,
+      "metric": "csr",
+      "n_pairs": 90,
+      "power": 0.711
+    },
+    {
+      "N_per_category": 40,
+      "alpha": 0.01,
+      "margin": 0.05,
+      "metric": "csr",
+      "n_pairs": 120,
+      "power": 0.83675
+    },
+    {
+      "N_per_category": 30,
+      "alpha": 0.05,
+      "margin": 0.1,
+      "metric": "exact_at_1",
+      "n_pairs": 39,
+      "power": 0.47125
+    },
+    {
+      "N_per_category": 40,
+      "alpha": 0.05,
+      "margin": 0.1,
+      "metric": "exact_at_1",
+      "n_pairs": 52,
+      "power": 0.56775
+    }
+  ],
+  "note": "estimate (not a result): T8/T8b measured seconds; H3-exact is secondary (alpha 0.05, unadjusted)"
+}

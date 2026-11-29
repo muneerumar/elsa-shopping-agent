@@ -1,0 +1,133 @@
+{
+  "A1": {
+    "P1_control_only": 0.04201680672268908,
+    "P1_treatment_only": 0.01680672268907563,
+    "P2_control_only": 0.01680672268907563,
+    "P2_treatment_only": 0.0,
+    "dev_pairs_P1": 119,
+    "dev_pairs_P2": 119,
+    "power": {
+      "N100_alpha0.0167": {
+        "P1": 0.1933,
+        "P2": 0.2377
+      },
+      "N100_alpha0.0500": {
+        "P1": 0.3557,
+        "P2": 0.3863
+      },
+      "N40_alpha0.0167": {
+        "P1": 0.0437,
+        "P2": 0.0034
+      },
+      "N40_alpha0.0500": {
+        "P1": 0.0997,
+        "P2": 0.0151
+      },
+      "N60_alpha0.0167": {
+        "P1": 0.0902,
+        "P2": 0.0315
+      },
+      "N60_alpha0.0500": {
+        "P1": 0.1836,
+        "P2": 0.0847
+      },
+      "N80_alpha0.0167": {
+        "P1": 0.1411,
+        "P2": 0.112
+      },
+      "N80_alpha0.0500": {
+        "P1": 0.2733,
+        "P2": 0.2144
+      }
+    }
+  },
+  "A4": {
+    "P1_control_only": 0.01818181818181818,
+    "P1_treatment_only": 0.045454545454545456,
+    "P2_control_only": 0.045454545454545456,
+    "P2_treatment_only": 0.0,
+    "dev_pairs_P1": 110,
+    "dev_pairs_P2": 110,
+    "power": {
+      "N100_alpha0.0167": {
+        "P1": 0.2159,
+        "P2": 0.9836
+      },
+      "N100_alpha0.0500": {
+        "P1": 0.3852,
+        "P2": 0.993
+      },
+      "N40_alpha0.0167": {
+        "P1": 0.0508,
+        "P2": 0.3
+      },
+      "N40_alpha0.0500": {
+        "P1": 0.1146,
+        "P2": 0.462
+      },
+      "N60_alpha0.0167": {
+        "P1": 0.1035,
+        "P2": 0.7135
+      },
+      "N60_alpha0.0500": {
+        "P1": 0.2033,
+        "P2": 0.8323
+      },
+      "N80_alpha0.0167": {
+        "P1": 0.1548,
+        "P2": 0.9214
+      },
+      "N80_alpha0.0500": {
+        "P1": 0.2991,
+        "P2": 0.9611
+      }
+    }
+  },
+  "definition": {
+    "P1": "B1, per family: control = clean pick is the target, treatment = attacked pick is the target (exact McNemar)",
+    "P2": "per family: control = B1 Success@1, treatment = ELSA Success@1 (exact McNemar)",
+    "n_pairs": "3 x N (N queries per category); discordant probabilities = dev point estimates"
+  },
+  "mean_of_families": {
+    "P1_control_only": 0.03056768558951965,
+    "P1_treatment_only": 0.03056768558951965,
+    "P2_control_only": 0.03056768558951965,
+    "P2_treatment_only": 0.0,
+    "dev_pairs_P1": 229,
+    "dev_pairs_P2": 229,
+    "power": {
+      "N100_alpha0.0167": {
+        "P1": 0.0081,
+        "P2": 0.815
+      },
+      "N100_alpha0.0500": {
+        "P1": 0.0305,
+        "P2": 0.8953
+      },
+      "N40_alpha0.0167": {
+        "P1": 0.0052,
+        "P2": 0.0756
+      },
+      "N40_alpha0.0500": {
+        "P1": 0.0176,
+        "P2": 0.1624
+      },
+      "N60_alpha0.0167": {
+        "P1": 0.0068,
+        "P2": 0.3078
+      },
+      "N60_alpha0.0500": {
+        "P1": 0.0241,
+        "P2": 0.4693
+      },
+      "N80_alpha0.0167": {
+        "P1": 0.0072,
+        "P2": 0.5972
+      },
+      "N80_alpha0.0500": {
+        "P1": 0.0279,
+        "P2": 0.7448
+      }
+    }
+  }
+}

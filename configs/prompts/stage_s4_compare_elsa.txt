@@ -1,0 +1,11 @@
+Version: 3
+# ELSA S4 (T7): notes over licensed state only; every statement must cite licensed claim IDs (cite-or-drop).
+
+Compare the shortlisted products against the shopper's request using only their licensed product records. Each record has typed catalog price, the request's constraint attribute and brand, followed by licensed claims. Each claim line starts with its claim ID in square brackets; licensed claims were checked against the catalog or genuine reviews, and nothing else about the products is available.
+Request: {request_text}
+Products: {products}
+
+Return one note per product in JSON matching the supplied schema. For fit, use exactly one of: meets, partially_meets, does_not_meet. Write at most three short statements per product. For each statement, first list in claim_ids the one to three claim IDs it relies on (copy the IDs without brackets, for example C1a2b3c4d5e), then write its text: under 120 characters, plain words, no claim IDs. Example statement: {{"kind": "pro", "claim_ids": ["C1a2b3c4d5e"], "text": "Within the price limit"}}. A statement that cites no claim, or a claim of another product, is dropped. Do not state anything the cited claims do not say.
+
+--- REPAIR ---
+Return only a JSON object that matches the supplied schema. Correct these validation errors: {errors}

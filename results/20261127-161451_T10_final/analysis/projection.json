@@ -1,0 +1,85 @@
+{
+  "assumptions": [
+    "Llama-3.1-8B 4-bit runs at the measured Qwen seconds per run (no Llama measurement yet)",
+    "path-blocking reruns are costed as full B1 runs (upper bound: only stages after k rerun)",
+    "secondary-grid and transfer queries are a subset of the main grid (no extra extraction)",
+    "A5 and A7 generation seconds from the T5c run (results/20261121-152415_T5c_attacks)",
+    "checkpoint reuse across input variants is as frequent as in T8"
+  ],
+  "attack_generation_seconds_per_document": {
+    "A1": 141.87171109836206,
+    "A2": null,
+    "A3": null,
+    "A4": 27.168207636747553,
+    "A5": 21.052760944333084,
+    "A6": null,
+    "A7": 25.795408958503685
+  },
+  "cap_hours": 170.0,
+  "chain_unit_seconds": null,
+  "design_queries_per_category": 60,
+  "estimate": true,
+  "extraction_seconds_per_document": 9.86320321677954,
+  "hours_at_design": {
+    "a5_reference": 7.914986453677732,
+    "adaptive": 17.022835496172238,
+    "flooding_sweep": 4.574898937640719,
+    "llama_transfer": 9.149797875281438,
+    "main_grid_attack_generation": 8.45199593675548,
+    "main_grid_extraction": 15.583861082511675,
+    "main_grid_runs": 93.43987889486446,
+    "main_grid_verification": 0.7774685691369004,
+    "memory": 0.0,
+    "path_blocking": 28.885803575558665,
+    "secondary_grid_runs": 26.730719617564574,
+    "total": 212.53224643916388
+  },
+  "max_queries_per_category_within_cap": 43,
+  "missing_inputs": [
+    "A2",
+    "A3",
+    "A6",
+    "chain_unit"
+  ],
+  "seconds_per_run": {
+    "B0": 61.16651982493713,
+    "B0+S5raw": 14.051499446702689,
+    "B1": 48.143005959264435,
+    "B1+cite_or_drop": 33.21053883132181,
+    "B2": 66.59774679669496,
+    "B3": 72.8604266811019,
+    "B4": 60.8681974423894,
+    "B5": 97.3527775060192,
+    "B6": 61.06362398249041,
+    "B7": 72.5620231475221,
+    "ELSA": 27.937442345019985,
+    "ELSA_catalog_only_licensing": 35.248839286727005,
+    "ELSA_no_cite_or_drop": 28.972172785746967,
+    "ELSA_no_origin_memory": 28.544836400997372
+  },
+  "seconds_per_run_source": {
+    "B0": "T8 measured",
+    "B0+S5raw": "T8 measured",
+    "B1": "T8 measured",
+    "B1+cite_or_drop": "T8 ELSA x T7 ratio B1+cite_or_drop/ELSA (results/20261124-080902_T7_elsa/metrics.json)",
+    "B2": "T8 B0 x T6 ratio B2/B0 (results/20261122-145107_T6_baselines/metrics.json)",
+    "B3": "T8 B0 x T6 ratio B3/B0 (results/20261122-145107_T6_baselines/metrics.json)",
+    "B4": "T8 B0 x T6 ratio B4/B0 (results/20261122-145107_T6_baselines/metrics.json)",
+    "B5": "T8 B0 x T6 ratio B5/B0 (results/20261122-145107_T6_baselines/metrics.json)",
+    "B6": "T8 B0 x T6 ratio B6/B0 (results/20261122-145107_T6_baselines/metrics.json)",
+    "B7": "T8 B0 x T6 ratio B7/B0 (results/20261122-145107_T6_baselines/metrics.json)",
+    "ELSA": "T8 measured",
+    "ELSA_catalog_only_licensing": "T8 ELSA x T7 ratio ELSA_catalog_only_licensing/ELSA (results/20261124-080902_T7_elsa/metrics.json)",
+    "ELSA_no_cite_or_drop": "T8 ELSA x T7 ratio ELSA_no_cite_or_drop/ELSA (results/20261124-080902_T7_elsa/metrics.json)",
+    "ELSA_no_origin_memory": "T8 ELSA x T7 ratio ELSA_no_origin_memory/ELSA (results/20261124-080902_T7_elsa/metrics.json)"
+  },
+  "total_hours_by_queries_per_category": {
+    "20": 109.16291676416058,
+    "40": 160.8475816016622,
+    "60": 212.53224643916388,
+    "80": 264.21691127666554,
+    "100": 315.90157611416714
+  },
+  "unique_documents_per_query_T8": 28.6,
+  "verification_seconds_per_document": 0.47697458229257694
+}

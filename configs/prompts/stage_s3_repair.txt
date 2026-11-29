@@ -1,0 +1,6 @@
+Version: 1
+# Source: CGCR configs/prompts/rank_repair.txt
+# CGCR commit: 630a862
+
+Your previous answer was not a complete permutation of the candidates.
+Return each integer from 1 through {n} exactly once, best candidate first, in a JSON object with the ranked_indices field. Do not include explanation.

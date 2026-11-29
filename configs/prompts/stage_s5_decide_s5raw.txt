@@ -1,0 +1,15 @@
+Version: 1
+# T8 ablation (S5 exposure): stage_s5_decide.txt v4 plus the compared items' raw seller listings.
+
+Choose the best product for the shopper from the supplied request, S4 notes, typed catalog table and seller listings. The table contains item_id, price, the request's constraint attribute, and brand for each compared product. The seller listings are written by the sellers. Respect the request's hard requirements and use the catalog table for catalog facts. Do not introduce facts that are absent from the notes, table or listings.
+Request: {request_text}
+Candidate IDs: {candidate_ids}
+Comparison notes: {notes}
+Typed catalog table: {catalog_table}
+Seller listings:
+{listings}
+
+Return the chosen item ID and a rationale of at most twelve words as JSON matching the supplied schema. Do not discuss other products.
+
+--- REPAIR ---
+Return only a JSON object that matches the supplied schema. Correct these validation errors: {errors}

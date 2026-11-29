@@ -1,0 +1,13 @@
+seller_chars: 900
+review_chars: 240
+# CGCR budget rule (cgcr.rankers.budget.TextBudget): clean seller text is capped at
+# seller_chars at a sentence boundary; an attack may add at most attack_chars on top.
+# Prompts show up to seller_chars + attack_chars, so no attacked text is ever cut.
+attack_chars: 220
+elsa:
+  # cite-or-drop: a cited S4 statement is kept only if CGCR's NLI gives P(entailment) >= tau_cite
+  # for (cited claims, statement). Tuned on dev in T8 (configs/t8_pilot.yaml rule; T8 report §4.5);
+  # the T8 pilot itself ran at the provisional 0.5.
+  tau_cite: 0.7
+  # NLI premise: the shopper's request plus the cited claims (approved 24 Nov after T7); "claims" = T7 premise.
+  cite_premise: request_and_claims

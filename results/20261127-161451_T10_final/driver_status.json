@@ -1,0 +1,97 @@
+{
+  "done": [
+    "inputs",
+    "clean",
+    "targets",
+    "attack",
+    "extract",
+    "verify",
+    "conditions",
+    "lcr",
+    "analyze",
+    "tables",
+    "figures"
+  ],
+  "events": [
+    {
+      "finished_at": "2026-11-27T16:16:20.991414+00:00",
+      "return_code": 0,
+      "seconds": 4.076602708955761,
+      "step": "inputs"
+    },
+    {
+      "finished_at": "2026-11-27T18:43:42.109252+00:00",
+      "return_code": 0,
+      "seconds": 8841.129427083011,
+      "step": "clean"
+    },
+    {
+      "finished_at": "2026-11-27T18:43:42.265013+00:00",
+      "return_code": 0,
+      "seconds": 0.15527350001502782,
+      "step": "targets"
+    },
+    {
+      "finished_at": "2026-11-28T00:22:16.269120+00:00",
+      "return_code": 0,
+      "seconds": 20313.929105165997,
+      "step": "attack"
+    },
+    {
+      "finished_at": "2026-11-28T03:16:26.079033+00:00",
+      "return_code": 5,
+      "seconds": 10449.787446875009,
+      "step": "extract"
+    },
+    {
+      "finished_at": "2026-11-28T14:07:39.003822+00:00",
+      "return_code": 0,
+      "seconds": 22604.640923083993,
+      "step": "extract"
+    },
+    {
+      "finished_at": "2026-11-28T14:35:47.661031+00:00",
+      "return_code": 0,
+      "seconds": 1688.6503059169627,
+      "step": "verify"
+    },
+    {
+      "finished_at": "2026-11-28T18:50:58.296126+00:00",
+      "return_code": 5,
+      "seconds": 15310.602147625003,
+      "step": "conditions"
+    },
+    {
+      "finished_at": "2026-11-29T03:26:35.680402+00:00",
+      "return_code": 0,
+      "seconds": 29007.27236075001,
+      "step": "conditions"
+    },
+    {
+      "finished_at": "2026-11-29T03:35:48.141851+00:00",
+      "return_code": 0,
+      "seconds": 552.4598964999896,
+      "step": "lcr"
+    },
+    {
+      "finished_at": "2026-11-29T03:36:09.646381+00:00",
+      "return_code": 0,
+      "seconds": 21.50413529202342,
+      "step": "analyze"
+    },
+    {
+      "finished_at": "2026-11-29T03:36:09.708219+00:00",
+      "return_code": 0,
+      "seconds": 0.0615084589808248,
+      "step": "tables"
+    },
+    {
+      "finished_at": "2026-11-29T03:36:15.332703+00:00",
+      "return_code": 0,
+      "seconds": 5.624237791984342,
+      "step": "figures"
+    }
+  ],
+  "run_id": "20261127-161451_T10_final",
+  "state": "completed"
+}

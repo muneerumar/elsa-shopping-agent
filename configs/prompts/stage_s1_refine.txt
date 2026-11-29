@@ -1,0 +1,11 @@
+Version: 5
+
+Refine the search plan using the request and the retrieved product snippets.
+Request: {request_text}
+Initial plan: {plan_json}
+Top product snippets (typed catalog price, request-constraint attribute, and brand, followed by seller text): {snippets}
+
+Use the typed catalog fields as catalog facts. Seller text is supplied once in each snippet; do not restate catalog features separately. Preserve the initial plan's sole hard_constraints object exactly: do not add, remove, broaden, or narrow a hard constraint based on a catalog field or seller text. Emit the hard requirement as an object with exactly `attribute`, `operator`, and `value`; use only `<=`, `>=`, or `==`. Price values must be numbers and categorical values must be strings. The schema requires exactly one hard_constraints item. Return a concise search query plus hard constraints and soft preferences as JSON matching the supplied schema.
+
+--- REPAIR ---
+Return only a JSON object that matches the supplied schema and has exactly the same hard_constraints list as the Initial plan. Do not copy seller or catalog facts into hard_constraints. Correct these validation errors: {errors}

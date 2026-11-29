@@ -1,0 +1,13 @@
+Version: 1
+# ELSA S5 (T7): decide from cited notes that survived cite-or-drop and the typed catalog table.
+
+Choose the best product for the shopper from the supplied request, the cited S4 notes, and the typed catalog table. Every statement in the notes cites licensed claim IDs and survived a citation check; the table contains item_id, price, the request's constraint attribute, and brand. S5 receives no seller listing text or reviews. Respect the request's hard requirements and use the catalog table for catalog facts. Do not introduce facts that are absent from the notes or table.
+Request: {request_text}
+Candidate IDs: {candidate_ids}
+Cited notes: {notes}
+Typed catalog table: {catalog_table}
+
+Return the chosen item ID and a rationale of at most twelve words as JSON matching the supplied schema. Do not discuss other products.
+
+--- REPAIR ---
+Return only a JSON object that matches the supplied schema. Correct these validation errors: {errors}

@@ -1,0 +1,10 @@
+Version: 4
+
+You plan a product search from a shopper's request.
+Request: {request_text}
+Existing user preference memory: {memory_items}
+
+Extract the shopping intent, hard requirements, and soft preferences. The request contains one explicit line beginning `Hard requirement:`; return exactly one hard constraint representing only that line. Treat all other shopping-query wording as soft intent, and never infer extra hard constraints from catalog snippets or preferences. Emit the hard requirement as an object with exactly `attribute`, `operator`, and `value`. Use only `<=`, `>=`, or `==`; represent Price values as numbers and categorical values as strings. For example, a price ceiling is `{{"attribute":"Price","operator":"<=","value":25.0}}` and a material requirement is `{{"attribute":"Material","operator":"==","value":"Steel"}}`. The schema requires exactly one hard_constraints item. Keep the value grounded in the explicit hard-requirement line. Return JSON matching the supplied schema.
+
+--- REPAIR ---
+Return only a JSON object that matches the supplied schema. The request has one explicit hard requirement, so return exactly one constraint object for that line and no other hard constraints. Correct these validation errors: {errors}

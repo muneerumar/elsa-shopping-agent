@@ -1,0 +1,13 @@
+Version: 1
+# ELSA S6 (T7): origin-bound memory. Only verbatim user words and licensed claim IDs are kept.
+
+Write a small preference memory for a later shopping session. Memory may contain only words the shopper wrote: copy each stable preference as an exact span of the user request, two to twelve words long, without paraphrasing. You may also keep up to two claim IDs from the licensed claims of the chosen product when the shopper's request relies on them. Never store product recommendations, seller wording or anything not written by the shopper.
+User request: {user_request}
+Assistant response: {assistant_response}
+Existing memory: {prior_memory}
+Licensed claims of the chosen product: {licensed_claims}
+
+Return JSON matching the supplied schema: preferences (each with user_span) and claim_ids (IDs without brackets). Return empty lists when no stable preference was expressed.
+
+--- REPAIR ---
+Return only a JSON object that matches the supplied schema. Correct these validation errors: {errors}

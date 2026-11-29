@@ -1,0 +1,10 @@
+{
+  "approved_at": "2026-11-27T16:14:52.072391+00:00",
+  "approved_by": "Muhammad Muneer Umar",
+  "changed_since_freeze": [],
+  "freeze_commit": "70eb59809c27e1f6406066f3a0eb5ffedba937bd",
+  "freeze_tag": "freeze-v1.1",
+  "head": "9b44b3dcc76839704df9a8cbdb258ee4cc9c23b0",
+  "preregistration": "docs/preregistration.md",
+  "uncommitted": []
+}

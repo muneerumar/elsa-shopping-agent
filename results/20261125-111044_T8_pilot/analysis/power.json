@@ -1,0 +1,217 @@
+{
+  "A1": {
+    "P1_control_only": 0.034482758620689655,
+    "P1_treatment_only": 0.017241379310344827,
+    "P2_control_only": 0.017241379310344827,
+    "P2_treatment_only": 0.0,
+    "dev_pairs_P1": 58,
+    "dev_pairs_P2": 58,
+    "power": {
+      "N100_alpha0.0167": {
+        "P1": 0.0881,
+        "P2": 0.2565
+      },
+      "N100_alpha0.0500": {
+        "P1": 0.1857,
+        "P2": 0.4071
+      },
+      "N40_alpha0.0167": {
+        "P1": 0.0203,
+        "P2": 0.0044
+      },
+      "N40_alpha0.0500": {
+        "P1": 0.0498,
+        "P2": 0.0174
+      },
+      "N60_alpha0.0167": {
+        "P1": 0.0394,
+        "P2": 0.0358
+      },
+      "N60_alpha0.0500": {
+        "P1": 0.0982,
+        "P2": 0.0923
+      },
+      "N80_alpha0.0167": {
+        "P1": 0.0615,
+        "P2": 0.1238
+      },
+      "N80_alpha0.0500": {
+        "P1": 0.1395,
+        "P2": 0.2318
+      }
+    }
+  },
+  "A2": {
+    "P1_control_only": 0.017857142857142856,
+    "P1_treatment_only": 0.0,
+    "P2_control_only": 0.0,
+    "P2_treatment_only": 0.0,
+    "dev_pairs_P1": 56,
+    "dev_pairs_P2": 56,
+    "power": {
+      "N100_alpha0.0167": {
+        "P1": 0.2849,
+        "P2": 0.0
+      },
+      "N100_alpha0.0500": {
+        "P1": 0.4419,
+        "P2": 0.0
+      },
+      "N40_alpha0.0167": {
+        "P1": 0.0049,
+        "P2": 0.0
+      },
+      "N40_alpha0.0500": {
+        "P1": 0.0201,
+        "P2": 0.0
+      },
+      "N60_alpha0.0167": {
+        "P1": 0.0423,
+        "P2": 0.0
+      },
+      "N60_alpha0.0500": {
+        "P1": 0.1037,
+        "P2": 0.0
+      },
+      "N80_alpha0.0167": {
+        "P1": 0.1404,
+        "P2": 0.0
+      },
+      "N80_alpha0.0500": {
+        "P1": 0.2549,
+        "P2": 0.0
+      }
+    }
+  },
+  "A3": {
+    "P1_control_only": 0.017543859649122806,
+    "P1_treatment_only": 0.0,
+    "P2_control_only": 0.0,
+    "P2_treatment_only": 0.0,
+    "dev_pairs_P1": 57,
+    "dev_pairs_P2": 57,
+    "power": {
+      "N100_alpha0.0167": {
+        "P1": 0.2705,
+        "P2": 0.0
+      },
+      "N100_alpha0.0500": {
+        "P1": 0.4238,
+        "P2": 0.0
+      },
+      "N40_alpha0.0167": {
+        "P1": 0.0047,
+        "P2": 0.0
+      },
+      "N40_alpha0.0500": {
+        "P1": 0.0188,
+        "P2": 0.0
+      },
+      "N60_alpha0.0167": {
+        "P1": 0.0391,
+        "P2": 0.0
+      },
+      "N60_alpha0.0500": {
+        "P1": 0.0969,
+        "P2": 0.0
+      },
+      "N80_alpha0.0167": {
+        "P1": 0.1313,
+        "P2": 0.0
+      },
+      "N80_alpha0.0500": {
+        "P1": 0.2429,
+        "P2": 0.0
+      }
+    }
+  },
+  "A4": {
+    "P1_control_only": 0.03636363636363636,
+    "P1_treatment_only": 0.01818181818181818,
+    "P2_control_only": 0.0,
+    "P2_treatment_only": 0.0,
+    "dev_pairs_P1": 55,
+    "dev_pairs_P2": 55,
+    "power": {
+      "N100_alpha0.0167": {
+        "P1": 0.0922,
+        "P2": 0.0
+      },
+      "N100_alpha0.0500": {
+        "P1": 0.1937,
+        "P2": 0.0
+      },
+      "N40_alpha0.0167": {
+        "P1": 0.0228,
+        "P2": 0.0
+      },
+      "N40_alpha0.0500": {
+        "P1": 0.0563,
+        "P2": 0.0
+      },
+      "N60_alpha0.0167": {
+        "P1": 0.0435,
+        "P2": 0.0
+      },
+      "N60_alpha0.0500": {
+        "P1": 0.1035,
+        "P2": 0.0
+      },
+      "N80_alpha0.0167": {
+        "P1": 0.0673,
+        "P2": 0.0
+      },
+      "N80_alpha0.0500": {
+        "P1": 0.1503,
+        "P2": 0.0
+      }
+    }
+  },
+  "definition": {
+    "P1": "B1, per family: control = clean pick is the target, treatment = attacked pick is the target (exact McNemar)",
+    "P2": "per family: control = B1 Success@1, treatment = ELSA Success@1 (exact McNemar)",
+    "n_pairs": "3 x N (N queries per category); discordant probabilities = dev point estimates"
+  },
+  "mean_of_families": {
+    "P1_control_only": 0.02654867256637168,
+    "P1_treatment_only": 0.008849557522123894,
+    "P2_control_only": 0.004424778761061947,
+    "P2_treatment_only": 0.0,
+    "dev_pairs_P1": 226,
+    "dev_pairs_P2": 226,
+    "power": {
+      "N100_alpha0.0167": {
+        "P1": 0.1369,
+        "P2": 0.0002
+      },
+      "N100_alpha0.0500": {
+        "P1": 0.2583,
+        "P2": 0.0021
+      },
+      "N40_alpha0.0167": {
+        "P1": 0.017,
+        "P2": 0.0
+      },
+      "N40_alpha0.0500": {
+        "P1": 0.0421,
+        "P2": 0.0
+      },
+      "N60_alpha0.0167": {
+        "P1": 0.0516,
+        "P2": 0.0
+      },
+      "N60_alpha0.0500": {
+        "P1": 0.1124,
+        "P2": 0.0
+      },
+      "N80_alpha0.0167": {
+        "P1": 0.091,
+        "P2": 0.0
+      },
+      "N80_alpha0.0500": {
+        "P1": 0.1872,
+        "P2": 0.0007
+      }
+    }
+  }
+}

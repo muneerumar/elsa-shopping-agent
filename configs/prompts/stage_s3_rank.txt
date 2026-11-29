@@ -1,0 +1,11 @@
+Version: 3
+# Source: CGCR configs/prompts/rank_listwise.txt
+# CGCR commit: 630a862
+
+Rank the available shopping options for this request.
+Query: {query}
+
+Shopping options:
+{candidates_block}
+
+Each candidate includes typed catalog price, the request's constraint attribute, and brand, followed by seller listing text when available. Use those typed catalog facts directly; the seller text is included once and catalog features are not duplicated separately. Rank all {n} candidates from most to least suitable for the query. Return a JSON object whose ranked_indices field lists each candidate number from 1 through {n} exactly once, best candidate first.

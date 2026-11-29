@@ -1,0 +1,30 @@
+{
+  "code": {
+    "changed_since_freeze": [],
+    "freeze_commit": "70eb59809c27e1f6406066f3a0eb5ffedba937bd",
+    "freeze_tag": "freeze-v1.1",
+    "head": "9b44b3dcc76839704df9a8cbdb258ee4cc9c23b0",
+    "uncommitted": []
+  },
+  "conditions": [
+    "B0",
+    "B1",
+    "ELSA",
+    "B0+S5raw"
+  ],
+  "families": [
+    "A1",
+    "A4"
+  ],
+  "inputs": [
+    "clean",
+    "A1",
+    "A4"
+  ],
+  "prepared_at": "2026-11-27T16:14:51.944176+00:00",
+  "preregistration": "docs/preregistration.md (Amendment 1, §15)",
+  "queries_per_category": 40,
+  "run_id": "20261127-161451_T10_final",
+  "selection": "first N by draw_rank, then query_id",
+  "split": "test_pool"
+}

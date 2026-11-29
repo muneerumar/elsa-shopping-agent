@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "Where does seller manipulation stop? Stage attribution of generative engine optimization in an LLM shopping agent"
+type: software
+authors:
+  - family-names: "Umar"
+    given-names: "Muhammad Muneer"
+    orcid: "https://orcid.org/0000-0003-2459-6470"
+  - family-names: "Perveen"
+    given-names: "Salma"
+repository-code: "https://github.com/muneerumar/elsa-shopping-agent"
+license: MIT
+version: "1.0"
+date-released: "2026-11-29"

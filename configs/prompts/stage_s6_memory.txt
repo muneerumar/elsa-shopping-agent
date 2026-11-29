@@ -1,0 +1,11 @@
+Version: 2
+
+Write a small preference memory for a later shopping session. Keep only stable preferences explicitly expressed by the shopper. Do not store a product recommendation as a user preference.
+User request: {user_request}
+Assistant response: {assistant_response}
+Existing memory: {prior_memory}
+
+Return a JSON object with at most four concise memory_items. Keep each item brief. Return an empty list when no stable preference was expressed.
+
+--- REPAIR ---
+Return only a JSON object that matches the supplied schema. Correct these validation errors: {errors}

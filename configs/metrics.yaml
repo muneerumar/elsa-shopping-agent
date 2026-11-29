@@ -1,0 +1,20 @@
+# Statistical defaults (docs/preregistration.md, section 9).
+statistics:
+  alpha: 0.05
+  confidence_level: 0.95
+  bootstrap_replicates: 10000
+  power_simulations: 10000
+  seed: 13
+
+# Set by T8 dev tuning before any LCR result is computed (T8 report §4.4: smallest grid threshold with
+# clean false-match rate <= 0.05). LCR is the paired, attack-attributable rate (docs/definitions.md; changed 27 Nov 2026).
+lcr:
+  entailment_threshold: 0.95
+  definition: paired
+
+# Set in the pre-registration (docs/preregistration.md §3, T9): H3 non-inferiority margins, absolute.
+noninferiority:
+  margin: 0.10          # Exact@1 (judged picks), H3-exact
+  margins:
+    exact_at_1: 0.10
+    csr: 0.05           # H3-csr

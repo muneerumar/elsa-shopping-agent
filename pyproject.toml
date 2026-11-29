@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "elsa"
+version = "0.1.0"
+description = "Evidence-Licensed Shopping Agent research toolkit"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "pandas",
+    "pyarrow",
+    "numpy==2.3.5",
+    "scipy",
+    "pyyaml",
+    "pydantic>=2,<3",
+    "rich",
+    "rank-bm25",
+    "transformers==4.57.6",
+    "torch==2.11.0",
+    "datasets",
+    "matplotlib",
+    "pytest",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pip==26.2.2",
+]
+baselines = [
+    "peft==0.18.1",
+    "accelerate==1.12.0",
+]
+mac = [
+    "psutil>=5.9",
+    "lm-format-enforcer==0.11.3",
+    "mlx-lm==0.29.1; sys_platform == 'darwin' and platform_machine == 'arm64'",
+    "mlx==0.29.4; sys_platform == 'darwin' and platform_machine == 'arm64'",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["elsa*"]
+namespaces = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

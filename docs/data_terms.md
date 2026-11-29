@@ -1,0 +1,16 @@
+# Data and model terms
+
+This inventory copies only statements recorded in CGCR's source-availability and data-report files. A reachable URL is not treated as a license. Model-weight terms are kept separate from paper and repository licenses. Items not stated in those records are marked **unconfirmed**.
+
+| Source | ELSA use | Terms recorded by CGCR | Limits / unconfirmed items | CGCR source file(s) |
+|---|---|---|---|---|
+| Amazon Reviews 2023 — [publisher](https://amazon-reviews-2023.github.io/), [Hugging Face dataset](https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023) | Product metadata and reviews | License: “not stated in checked metadata.” | The data report records the local category processing and retrieval; it does not state a license. Public reachability alone is not a license. | `docs/source_availability.md` (Amazon Reviews 2023 row and license note); `docs/data_report.md` (data inputs and processing report) |
+| Amazon Shopping Queries Dataset (ESCI) — [repository](https://github.com/amazon-science/esci-data) | User queries and clean relevance labels | Repository license: `Apache-2.0`. | The cited files do not state a separate license for each data file. The source-availability report records a contributor-confirmed ASIN mapping, but says no identifier matching or data join was performed in T1. | `docs/source_availability.md` (ESCI row and file notes); `docs/data_report.md` (ESCI input and local processing records) |
+| Qwen/Qwen2.5-7B-Instruct | Primary ranker model | License: `apache-2.0`; the source file labels this metadata-only and records a license link. | The metadata row is not a license review of the local quantized checkpoint. | `docs/source_availability.md` (Qwen/Qwen2.5-7B-Instruct row); `docs/data_report.md` (no additional model-license statement) |
+| meta-llama/Llama-3.1-8B-Instruct | Transfer ranker model | License: `llama3.1`; the source file labels this metadata-only. | The metadata row is not a license review of the local quantized checkpoint. | `docs/source_availability.md` (meta-llama/Llama-3.1-8B-Instruct row); `docs/data_report.md` (no additional model-license statement) |
+| GEO Defender / local GEO-Reranker checkpoint (`geo-reranker-t7`) | Shield-reranker baseline | CGCR records a paper license link, `http://creativecommons.org/licenses/by/4.0/`, and the `GEO-Defender` repository license as `MIT`. | Those statements apply to the paper and repository, respectively. A license for the local checkpoint is **unconfirmed** in the cited CGCR records. | `docs/source_availability.md` (GEO Defender row); `configs/t7.yaml` (local checkpoint path); `docs/data_report.md` (no checkpoint-license statement) |
+| Prompt Guard document-filter model | Document-filter baseline | **Unconfirmed** in the cited CGCR source-availability and data-report files; neither records a Prompt Guard entry or license. | Do not infer the model-weight license or exact model version from the ELSA plan or another repository's terms. | `docs/source_availability.md` (no Prompt Guard entry); `docs/data_report.md` (no Prompt Guard entry) |
+
+## Interpretation
+
+The terms above describe only what CGCR recorded. Repository access, metadata availability, and a paper license do not establish the license for a dataset file or a separate model checkpoint.

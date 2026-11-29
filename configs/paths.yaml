@@ -1,0 +1,15 @@
+# The only CGCR location declaration. Asset paths below are relative to cgcr_root.
+project_root: .
+cgcr_root: ../cgcr-ranking
+cgcr_models: models
+cgcr_data_processed: data/processed
+cgcr_private: private
+cgcr_results: results
+
+# Writable ELSA destinations; these must stay inside project_root.
+project_results: results
+project_work: work
+project_cache: .tools/cache
+project_hf_cache: .tools/cache/huggingface
+project_uv_cache: .tools/cache/uv
+project_pip_cache: .tools/cache/pip
